@@ -4,7 +4,7 @@
     * [エクスプローラ追加](Filer)
   * 中規模アドイン
     * [フィルタのコピペ](FilterCopy)
-    * [フィルタのドラッグ](FilterDrag)
+    * [フィルタのドラッグ移動](FilterDrag)
   * 小規模アドイン
     * [エディットボックス微調整](EditBoxTweaker)
     * [拡張編集微調整](ExEditTweaker)
