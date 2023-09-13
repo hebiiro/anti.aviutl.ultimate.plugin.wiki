@@ -1,5 +1,5 @@
 * [[Home]] トップページ
-  * [[EditBoxTweaker]] エディットボックス微調整
+  * [エディットボックス微調整](EditBoxTweaker)
   * [[ExEditTweaker]] 拡張編集微調整
   * [[FilterCopy]] フィルタのコピペ
   * [[FilterDrag]] フィルタのドラッグ
