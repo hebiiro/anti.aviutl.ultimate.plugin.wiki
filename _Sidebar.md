@@ -1,7 +1,10 @@
-* [[Home]] トップページ
-  * [エディットボックス微調整](EditBoxTweaker)
-  * [[ExEditTweaker]] 拡張編集微調整
-  * [[FilterCopy]] フィルタのコピペ
-  * [[FilterDrag]] フィルタのドラッグ
-  * [[Nest]] ワークスペース化
-  * [[Filer]] エクスプローラ追加
+* [トップページ](Home)
+  * 大規模アドイン
+    * [ワークスペース化](Nest)
+    * [エクスプローラ追加](Filer)
+  * 中規模アドイン
+    * [フィルタのコピペ](FilterCopy)
+    * [フィルタのドラッグ](FilterDrag)
+  * 小規模アドイン
+    * [エディットボックス微調整](EditBoxTweaker)
+    * [拡張編集微調整](ExEditTweaker)
