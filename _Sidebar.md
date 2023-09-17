@@ -6,6 +6,14 @@
   * 中規模アドイン
     * [フィルタのコピペ](FilterCopy)
     * [フィルタのドラッグ移動](FilterDrag)
+    * [カラーコード](ColorCode)
+    * [最終フレーム自動調整](LastFrame)
+    * [エンコードガード](EncodeGuard)
   * 小規模アドイン
+    * [ネームケージ](Namecage)
     * [エディットボックス微調整](EditBoxTweaker)
     * [拡張編集微調整](ExEditTweaker)
+    * [ダイアログ位置調整](DialogPosition)
+<!--
+    * []()
+-->
