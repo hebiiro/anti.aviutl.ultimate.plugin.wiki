@@ -9,6 +9,9 @@
     * [カラーコード](ColorCode)
     * [最終フレーム自動調整](LastFrame)
     * [エンコードガード](EncodeGuard)
+    * [画像のエクスポート](SingleOut)
+    * [テキスト分解](TextSplit)
+    * [アイテム整列](ItemAlign)
   * 小規模アドイン
     * [ネームケージ](Namecage)
     * [エディットボックス微調整](EditBoxTweaker)
