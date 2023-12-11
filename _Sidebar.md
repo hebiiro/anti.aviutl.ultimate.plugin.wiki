@@ -12,11 +12,13 @@
     * [画像のエクスポート](SingleOut)
     * [テキスト分解](TextSplit)
     * [アイテム整列](ItemAlign)
+    * [シーン選択](SceneSelect)
   * 小規模アドイン
     * [ネームケージ](Namecage)
     * [エディットボックス微調整](EditBoxTweaker)
     * [拡張編集微調整](ExEditTweaker)
     * [ダイアログ位置調整](DialogPosition)
+    * [ダイアログサイズ調整](DialogSize)
 <!--
     * []()
 -->
