@@ -13,6 +13,7 @@
     * [テキスト分解](TextSplit)
     * [アイテム整列](ItemAlign)
     * [シーン選択](SceneSelect)
+    * [イージング選択](EasingSelect)
   * 小規模アドイン
     * [ネームケージ](Namecage)
     * [エディットボックス微調整](EditBoxTweaker)
