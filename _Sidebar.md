@@ -15,6 +15,7 @@
     * [シーン選択](SceneSelect)
     * [イージング選択](EasingSelect)
     * [フォントプレビュー](FontPreview)
+    * [フォント選択](FontSelect)
   * 小規模アドイン
     * [ネームケージ](Namecage)
     * [エディットボックス微調整](EditBoxTweaker)
