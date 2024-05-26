@@ -19,7 +19,7 @@ AviUtlの各ウィンドウを再帰分割可能なペインにドッキング�
 * `プライマリ` AviUtlと拡張編集のウィンドウです。
 * `セカンダリ` AviUtlプラグインのウィンドウです。
 * `サブウィンドウ` ユーザーが作成したサブウィンドウです。
-* `サブプロセス` `Nest.ini`で設定されたサブプロセスのウィンドウです。
+* `サブプロセス` `config/workspace.aua.json`で設定されたサブプロセスのウィンドウです。
 * `アルティメット` アルティメットプラグイン関連のウィンドウです。
 * `ファイラ` ファイラアドインのウィンドウです。
 
@@ -119,11 +119,6 @@ Shiftキーを押しながらメニューアイテムを選択した場合は、
 
 ## その他の使い方
 
-### SplitWindowのレイアウトを引き継ぐ場合
-
-SplitWindow.xmlをインポートしてください。<br>
-すべての設定を引き継ぐ場合はメニューアイテムを選択するとき、Shiftキーを押しておいてください。
-
 ### 特定のウィンドウが表示されなくなった場合
 
 1. そのウィンドウを一旦ドッキングさせます。
@@ -145,7 +140,7 @@ Shiftキーを押しながらサブウィンドウの✕ボタンを押します
 
 ### 再生時にプレビューを最大化する
 
-1. AviUtlを起動する前に`Nest.ini`で`useMaximumPlay=YES`に設定します。
+1. AviUtlを起動する前に`config/workspace.aua.json`で`use_maximum_play`を`true`に設定します。
 1. AviUtlメニューの`再生時最大化`を`ON`にします。
 1. この状態で再生すると、AviUtlウィンドウまたは再生ウィンドウが最大化されて表示されます。
 
@@ -157,73 +152,57 @@ Shiftキーを押しながらサブウィンドウの✕ボタンを押します
 ### ペインのキャプションを非表示にする
 
 `Shift+Win+Z`キーを押すとカーソル位置にあるペインのキャプションの表示状態が切り替わります。<br>
-キーは`Nest.ini`で変更できます。
+キーは`config/workspace.aua.json`で変更できます。
 
-## 設定ファイル(ini)
+## 設定ファイル
 
-AviUtlを起動する前に`Nest.ini`をテキストエディタで編集します。<br>
+AviUtlを起動する前に`config/workspace.aua.json`をテキストエディタで編集します。<br>
 
-```ini
-[Config]
-; YESを指定するとメニューに`再生時最大化`の項目が表示されるようになります。
-useMaximumPlay=NO
+* `use_maximum_play` 再生時最大化機能自体の有効/無効を指定します。`true`を指定するとメニューに`再生時最大化`の項目が表示されるようになります。
+* `shortcut_key`
+	* `show_caption` キャプションの表示状態を切り替えるショートカットキーです。
+		* `key` 仮想キーコードを指定します。
+		* `mod` 修飾キーを指定します。`SHIFT CTRL ALT WIN`を組み合わせて指定します。
 
-; キャプションの表示状態を切り替えるショートカットキーです。
-[ShortcutKey.showCaption]
-; 仮想キーコードを指定します。
-vk=Z
-; 修飾キーを指定します。`SHIFT CTRL ALT WIN`を組み合わせて指定します。
-modifier=SHIFT WIN
+* `psdtoolkit`
+	* `dock` `true`を指定するとPSDToolKit(外部)をドッキングできるようになります。
 
-[PSDToolKit]
-; YESを指定するとPSDToolKit(外部)をドッキングできるようになります。
-dock=NO
+* `bouyomisan`
+	* `dock` `true`を指定すると棒読みさんをドッキングできるようになります。
+	* `run` 棒読みさんのファイルパスを指定するとAviUtlと同時に棒読みさんも起動できるようになります。ファイルパスはエクスプローラで棒読みさんのexeファイルをShiftキーを押しながら右クリックし、「パスのコピー」を選択するとクリップボードにコピーできます。
 
-[Bouyomisan]
-; YESを指定すると棒読みさんをドッキングできるようになります。
-; 必要がない場合はNOにしておいたほうが負荷が少ないです。
-dock=NO
+* `console`
+	* `dock` `true`を指定するとコンソールウィンドウをドッキングできるようになります。
 
-; 棒読みさんのファイルパスを指定するとAviUtlと同時に棒読みさんも起動できるようになります。
-; ファイルパスはエクスプローラで棒読みさんのexeファイルをShiftキーを押しながら右クリックし、
-; 「パスのコピー」を選択するとクリップボードにコピーできます。
-run=
+## プリファレンスファイル(レイアウトファイル)
 
-[Console]
-; YESを指定するとコンソールウィンドウをドッキングできるようになります。
-; ※コンソールウィンドウが操作不可能になるバグが発生する可能性があります。
-dock=NO
-```
+AviUtlを起動する前に`config/workspace.preference.json`をテキストエディタで編集します。<br>
 
-### 設定ファイル(xml)
-
-AviUtlを起動する前に`Nest.xml`をテキストエディタで編集します。<br>
-
-* `<config>`
-	* `borderWidth` ボーダーの幅を指定します。
-	* `captionHeight` キャプションの高さを指定します。
-	* `tabHeight` タブの高さを指定します。
-	* `tabMode`
-		* `Caption` キャプションにタブを表示します。
-		* `Top` ペインの上側にタブを表示します。
-		* `Bottom` ペインの下側にタブを表示します。
-	* `fillColor` 背景の塗りつぶし色を指定します。
-	* `borderColor` ボーダーの色を指定します。
-	* `hotBorderColor` ホット状態のボーダーの色を指定します。
-	* `activeCaptionColor` アクティブキャプションの背景色を指定します。
-	* `activeCaptionTextColor` アクティブキャプションのテキストの色を指定します。
-	* `inactiveCaptionColor` 非アクティブキャプションの背景色を指定します。
-	* `inactiveCaptionTextColor` 非アクティブキャプションのテキストの色を指定します。
-	* `useTheme` `YES`を指定するとUIの描画にテーマを使用するようになります。
-	* `forceScroll` `YES`を指定するとマウスホイール時スクロールを優先します。
-	* `<mainWindow>`
-		* `<placement>` メインウィンドウの位置を指定します。ウィンドウ位置がおかしくなった場合はこのタグを削除してください。
-		* `<pane>` 入れ子にできます。
-			* `splitMode` `None`、`Vert`、`Horz`のいずれかを指定します。
-			* `origin` `TopLeft`、`BottomRight`のいずれかを指定します。
-			* `captionMode` `Hide`、`Show`のいずれかを指定します。
-			* `isBorderLocked` `YES`を指定するとボーダーをロックします。
-			* `border` `origin`からの相対値でボーダーの座標を指定します。
-			* `<dockShuttle>` このペインにドッキングさせるウィンドウを指定します。
-	* `<subWindow>` `<mainWindow>` とほぼ同じ設定ができます。
-	* `<floatShuttle>` フローティングウィンドウの位置を指定します。ウィンドウ位置がおかしくなった場合はこのタグを削除してください。
+* `border_width` ボーダーの幅を指定します。
+* `caption_height` キャプションの高さを指定します。
+* `tab_height` タブの高さを指定します。
+* `tab_mode`
+	* `caption` キャプションにタブを表示します。
+	* `top` ペインの上側にタブを表示します。
+	* `bottom` ペインの下側にタブを表示します。
+* `fill_color` 背景の塗りつぶし色を指定します。
+* `border_color` ボーダーの色を指定します。
+* `hot_border_color` ホット状態のボーダーの色を指定します。
+* `active_caption_color` アクティブキャプションの背景色を指定します。
+* `active_caption_text_color` アクティブキャプションのテキストの色を指定します。
+* `inactive_caption_color` 非アクティブキャプションの背景色を指定します。
+* `inactive_caption_text_color` 非アクティブキャプションのテキストの色を指定します。
+* `use_theme` `true`を指定するとUIの描画にテーマを使用するようになります。
+* `scroll_force` `true`を指定するとマウスホイール時スクロールを優先します。
+* `main_window`
+	* `placement` メインウィンドウの位置を指定します。ウィンドウ位置がおかしくなってしまった場合はこの要素を削除してください。
+	* `root_pane` ルートペインの設定です。
+		* `split_mode` `none`、`vert`、`horz`のいずれかを指定します。
+		* `origin` `top_left`、`bottom_right`のいずれかを指定します。
+		* `caption_mode` `hide`、`show`のいずれかを指定します。
+		* `border` `origin`からの相対値でボーダーの座標を指定します。
+		* `is_border_locked` `true`を指定するとボーダーをロックします。
+		* `dock_shuttle` このペインにドッキングさせるウィンドウを指定します。
+		* `pane` 子ペインの配列です。`root_pane`と同じ設定ができます。
+* `sub_window` サブウィンドウの配列です。`main_window`とほぼ同じ設定ができます。
+* `float_shuttle` フローティングウィンドウの位置を指定します。ウィンドウ位置がおかしくなってしまった場合はこの要素を削除してください。
