@@ -9,7 +9,7 @@ AviUtlをダークモード化します。
 
 ## 導入方法
 
-1. 32bit版のpythonをインストールします。
+1. 32bit版のpython(3.12以上)をインストールします。
 	1. [公式サイト](https://www.python.org/downloads/windows/)で`Windows installer (32-bit)`をダウンロードしてインストールします。
 1. `assets/dark/install_python_packages.bat`を実行して、追加パッケージをインストールします。
 1. `config/ultimate.auf.json`を編集してこのアドインをアクティブにします。
