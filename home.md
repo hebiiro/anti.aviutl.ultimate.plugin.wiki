@@ -1,58 +1,31 @@
-# アルティメットプラグイン
+# 🎉アルティメットプラグイン
 
 このプラグインは複数の機能(アドイン)を管理します。<br>
 
-## 設定方法
+## 🔧 設定方法
 
 基本的には`config`フォルダ内のファイルをテキストエディタで編集します。<br>
 アドインによってはGUIで設定できる場合もあります。<br>
 
-## アドインの有効/無効化
+### 📝 ultimate.auf.json
 
-1. AviUtlを一旦終了します。<br>
-2. `ultimate.auf.json`をテキストエディタで編集します。<br>
-	* `active`<br>
-		* `true`にするとそのアドインが読み込まれます。<br>
-		* `false`にするとそのアドインは読み込まれません。<br>
-	* `name`<br>
-		* アドインの名前です。<br>
-	* `args`<br>
-		* アドインに与える引数です。<br>
-		* 主に開発者用のオプションです。<br>
-		* デバッグバージョンで`debug`を与えるとデバッグトレースが有効になりますが、リリースバージョンでは何の影響ありません。<br>
-3. AviUtlを起動します。<br>
----
-`ultimate.auf.json`の例<br>
-```
-{
-	"addin": [
-		{ "active": true, "name": "dark", "args": "debug" },
-		{ "active": true, "name": "workspace", "args": "debug" },
-		{ "active": true, "name": "filer", "args": "debug" },
-		{ "active": true, "name": "audio_graph", "args": "debug" },
-		{ "active": true, "name": "item_wave", "args": "debug" },
-		{ "active": true, "name": "filter_copy", "args": "debug" },
-		{ "active": true, "name": "filter_drag", "args": "debug" },
-		{ "active": true, "name": "color_code", "args": "debug" },
-		{ "active": true, "name": "last_frame", "args": "debug" },
-		{ "active": true, "name": "output_check", "args": "debug" },
-		{ "active": true, "name": "image_export", "args": "debug" },
-		{ "active": true, "name": "text_split", "args": "debug" },
-		{ "active": true, "name": "item_align", "args": "debug" },
-		{ "active": true, "name": "font_preview", "args": "debug" },
-		{ "active": true, "name": "font_select", "args": "debug" },
-		{ "active": true, "name": "scene_select", "args": "debug" },
-		{ "active": true, "name": "ease_select", "args": "debug" },
-		{ "active": true, "name": "zoom_select", "args": "debug" },
-		{ "active": true, "name": "dirty_check", "args": "debug" },
-		{ "active": true, "name": "namecage", "args": "debug" },
-		{ "active": true, "name": "editbox_tweaker", "args": "debug" },
-		{ "active": true, "name": "exedit_tweaker", "args": "debug" },
-		{ "active": true, "name": "dialog_position", "args": "debug" },
-		{ "active": true, "name": "dialog_size", "args": "debug" }
-	]
-}
-```
+1. AviUtlを一旦終了します。
+1. `config/ultimate.auf.json`をテキストエディタで編集します。
+<br>ファイルが存在しない場合は`config/default`フォルダにあるものを`config`フォルダにコピーしてから編集してください。
+	* `python_file_name` python312.dllのパスを指定します。
+	<br>デフォルトでは`ultimate/assets/python32/python312.dll`を読み込むようになっています。
+	<br>システムに存在するPython(32bit版)を使用する場合はこの値を`python312.dll`に書き換えてください。
+	* `addin`
+		* `active`
+			* `true`にするとそのアドインが読み込まれます。
+			* `false`にするとそのアドインは読み込まれません。
+		* `name`
+			* アドインの名前です。
+		* `args`
+			* アドインに与える引数です。
+			* 主に開発者用のオプションです。
+			* デバッグバージョンで`debug`を与えるとデバッグトレースが有効になりますが、リリースバージョンでは何の影響ありません。
+1. AviUtlを起動します。
 
 ## アドインの一覧
 
