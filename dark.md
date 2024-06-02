@@ -7,15 +7,6 @@ AviUtlをダークモード化します。
 [<img width="400px" src="../assets/96464759/116770c4-e425-4d3f-9681-5b59d406479a">](../assets/96464759/116770c4-e425-4d3f-9681-5b59d406479a)
 [<img width="400px" src="../assets/96464759/e8afc332-516f-4e56-8059-c02914ba6409">](../assets/96464759/e8afc332-516f-4e56-8059-c02914ba6409)
 
-## 導入方法
-
-1. 32bit版のPython(3.12以上)をインストールします。
-	* [Pythonの公式サイト](https://www.python.org/downloads/windows/)から`Windows installer (32-bit)`をダウンロードしてインストールします。
-	* ※Microsoft Storeでは32bit版しかインストールされないようなので、公式サイトのものを使用してください。
-1. `assets/dark/install_python_packages.bat`を実行して、追加パッケージをインストールします。
-	* もしくは、手動で`pywin32`をインストールします。
-1. `config/ultimate.auf.json`を編集してこのアドインをアクティブにします。
-
 ## 設定方法
 
 1. AviUtlウィンドウのメニューで「編集」＞「アルティメットプラグイン」＞「ダークモード化」を選択します。
