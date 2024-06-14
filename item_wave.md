@@ -4,7 +4,7 @@
 
 ## 📷 スクリーンショット
 
-[<img width="400px" src
+[<img width="800px" src
 ="https://github.com/hebiiro/anti.aviutl.ultimate.plugin/assets/96464759/6d1540b9-5968-4bf2-9ea7-d7d125ba2297">
 ](https://github.com/hebiiro/anti.aviutl.ultimate.plugin/assets/96464759/6d1540b9-5968-4bf2-9ea7-d7d125ba2297)
 
