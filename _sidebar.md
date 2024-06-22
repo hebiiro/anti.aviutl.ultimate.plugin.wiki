@@ -4,6 +4,7 @@
     * [ワークスペース化](workspace)
     * [ファイラ](filer)
     * [アイテム波形](item_wave)
+    * [設定ブラウザ](settings_browser)
   * 中規模アドイン
     * [フィルタコピー](filter_copy)
     * [フィルタドラッグ](filter_drag)
