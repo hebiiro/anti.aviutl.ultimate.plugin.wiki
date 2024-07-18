@@ -10,11 +10,13 @@
 ### 📝ultimate.auf.json
 
 1. AviUtlを一旦終了します。
-1. `config/ultimate.auf.json`をテキストエディタで編集します。
+1. `plugins\ultimate\ui\アルティメットプラグインの設定.html_local`ファイルを実行します。
+	* `.html_local`ファイルは[『ローカルウェブアプリ』](local_web_app)で開く必要があります。
+1. もしくは`config/ultimate.auf.json`をテキストエディタで編集します。
 	* ファイルが存在しない場合は`config/default`フォルダにあるものを`config`フォルダにコピーしてから編集してください。
 	* `python_file_name` ✏️python312.dllのパスを指定します。
 		* ✏️デフォルトでは`ultimate/assets/python32/python312.dll`を読み込むようになっています。
-		* ✏️システムに存在するPython(32bit版)を使用する場合はこの値を`python312.dll`に書き換えてください。
+		* ✏️システムに存在するPython(32bit版)を使用する場合はこの値を``(空文字列)に書き換えてください。
 	* `addin`
 		* `active`
 			* ✏️`true`にするとそのアドインが読み込まれます。
